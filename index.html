@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="Birthday gift for Siti Nur Tasbillah — a special story, wishes, and music for 7 Juni 2007." />
+  <meta name="theme-color" content="#030008" />
+  <title>Bibil Birthday — Siti Nur Tasbillah</title>
+
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/effects.css" />
+
+  <style>
+    /* Critical above-fold paint */
+    html { background: #030008; }
+  </style>
+</head>
+<body>
+
+  <!-- ─── CURSOR ──────────────────────────────────────────── -->
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="cursor-follower" aria-hidden="true"></div>
+
+  <!-- ─── FIXED LAYERS ────────────────────────────────────── -->
+  <canvas id="galaxy-canvas" aria-hidden="true"></canvas>
+  <canvas id="three-canvas" aria-hidden="true"></canvas>
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+  <div class="grain-overlay" aria-hidden="true"></div>
+  <div class="noise-overlay" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ─── PRELOADER ───────────────────────────────────────── -->
+  <div id="preloader" role="progressbar" aria-label="Loading experience">
+    <div class="preloader__bg"></div>
+    <div class="preloader__rings">
+      <div class="preloader__ring-outer"></div>
+      <div class="preloader__ring-mid"></div>
+    </div>
+
+    <div class="preloader__content">
+      <span class="preloader__heart">♡</span>
+      <div class="preloader__ring" aria-hidden="true"></div>
+      <p class="preloader__quote"></p>
+      <div>
+        <div class="preloader__bar">
+          <div class="preloader__bar-fill"></div>
+        </div>
+        <span class="preloader__percent">0%</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ─── NAVIGATION ──────────────────────────────────────── -->
+  <nav class="nav" aria-label="Main navigation">
+    <a href="#hero" class="nav__logo">Bibil</a>
+    <ul class="nav__links" role="list">
+      <li><a href="#timeline" class="hover-line">Story</a></li>
+      <li><a href="#gallery" class="hover-line">Gallery</a></li>
+      <li><a href="#love-letter" class="hover-line">Letter</a></li>
+      <li><a href="#finale" class="hover-line">Ending</a></li>
+    </ul>
+  </nav>
+
+  <!-- ─── NAV DOTS ─────────────────────────────────────────── -->
+  <nav class="nav-dots" aria-label="Section navigation"></nav>
+
+  <!-- ─── AUDIO PLAYER (injected by audio-system.js) ──────── -->
+
+  <!-- ════════════════════════════════════════════════════════
+       MAIN EXPERIENCE
+       ════════════════════════════════════════════════════════ -->
+  <main>
+
+    <!-- ─── HERO ──────────────────────────────────────────── -->
+    <section class="hero" id="hero" data-scene="hero">
+      <div class="hero__particles" aria-hidden="true"></div>
+
+      <div class="hero__inner">
+        <div class="hero__badge">
+          <span>Birthday gift for Siti Nur Tasbillah</span>
+        </div>
+
+        <h1 class="hero__headline t-hero glow-text">
+          <span class="line">Bibil</span>
+          <span class="line">Birthday</span>
+        </h1>
+
+        <p class="hero__sub">
+          Untuk Siti Nur Tasbillah — 7 Juni 2007.
+          Semoga setiap langkah hari ini diberkati dan terasa hangat.
+        </p>
+
+        <div class="hero__cta">
+          <a href="#timeline" class="btn btn-primary" data-magnetic>
+            Enter the Story
+          </a>
+          <a href="#love-letter" class="btn btn-ghost" data-magnetic>
+            Read the Letter
+          </a>
+        </div>
+      </div>
+
+      <div class="hero__scroll-hint" aria-hidden="true">
+        <span>scroll</span>
+        <div class="hero__scroll-arrow"></div>
+      </div>
+
+      <!-- Decorative orbs -->
+      <div class="orb-decoration orb-violet" style="width:600px;height:600px;top:-20%;right:-15%;opacity:0.5;"></div>
+      <div class="orb-decoration orb-pink" style="width:400px;height:400px;bottom:-10%;left:-8%;opacity:0.4;"></div>
+    </section>
+
+    <!-- ─── TIMELINE ──────────────────────────────────────── -->
+    <section class="timeline" id="timeline" data-scene="timeline">
+      <div class="section-number" aria-hidden="true">01</div>
+      <div class="container">
+        <header class="section-header">
+          <p class="t-label section-header__eyebrow" data-reveal="fade-up">
+            Story Love
+          </p>
+          <div class="section-divider"></div>
+          <h2 class="t-section-title section-header__title" data-reveal="fade-up">
+            Untukmu<br /><em style="font-style:italic;color:var(--clr-pink-soft);">yang selalu istimewa</em>
+          </h2>
+          <p class="section-header__desc t-body" data-reveal="fade-up">
+            Satu rangkaian kata dan doa untuk Siti, supaya setiap harinya terasa lebih ringan, lebih hangat, dan penuh harapan.
+          </p>
+        </header>
+
+        <div class="timeline__inner">
+          <div class="timeline__glow-line" aria-hidden="true"></div>
+          <div class="timeline__items"></div>
+          <!-- Items injected by JS -->
+        </div>
+      </div>
+
+      <div class="orb-decoration orb-blue" style="width:500px;height:500px;top:30%;left:-10%;opacity:0.3;"></div>
+    </section>
+
+    <!-- ─── GALLERY ───────────────────────────────────────── -->
+    <section class="gallery" id="gallery" data-scene="gallery">
+      <div class="section-number" aria-hidden="true">02</div>
+      <div class="container">
+        <header class="section-header">
+          <p class="t-label section-header__eyebrow" data-reveal="fade-up">
+            Kenangan Hari Ini
+          </p>
+          <div class="section-divider"></div>
+          <h2 class="t-section-title section-header__title" data-reveal="fade-up">
+            Untukmu<br /><em style="font-style:italic;color:var(--clr-violet-soft);">di hari istimewa</em>
+          </h2>
+          <p class="section-header__desc t-body" data-reveal="fade-up">
+            Satu kartu kecil untuk momen ulang tahunmu. Semoga harimu selalu terasa hangat dan penuh arti.
+          </p>
+        </header>
+
+        <div class="gallery__grid" role="list"></div>
+
+        <div style="text-align:center;margin-top:clamp(40px,6vw,72px);">
+          <p class="t-quote" data-reveal="scale" style="max-width:600px;margin:0 auto;color:var(--clr-white-40);">
+            "Selamat ulang tahun, Siti. Semoga semua kenangan hari ini menjadi pelan cerita yang selalu penuh doa." 
+          </p>
+        </div>
+      </div>
+
+      <div class="orb-decoration orb-pink" style="width:600px;height:600px;bottom:-10%;right:-10%;opacity:0.35;"></div>
+    </section>
+
+    <!-- ─── LOVE LETTER ───────────────────────────────────── -->
+    <section class="love-letter" id="love-letter" data-scene="love-letter">
+      <div class="section-number" aria-hidden="true">03</div>
+      <div class="letter__spotlight" aria-hidden="true"></div>
+
+      <div class="love-letter__inner">
+        <header class="section-header">
+          <p class="t-label section-header__eyebrow" data-reveal="fade-up">
+            Untuk Hari Ulang Tahunmu
+          </p>
+          <div class="section-divider"></div>
+          <h2 class="t-section-title section-header__title" data-reveal="fade-up">
+            Pesan untuk Siti Nur Tasbillah<br /><em style="font-style:italic;color:var(--clr-pink-soft);">dari Awan</em>
+          </h2>
+        </header>
+
+        <div class="love-letter__paper glass-card">
+          <span class="letter__salutation">Untuk Siti Nur Tasbillah, di Hari Ulang Tahunmu</span>
+
+          <div class="letter__body">
+            <p>Ada orang-orang yang datang sekadar singgah dalam hidup kita. Ada pula yang hadir tanpa banyak suara, namun perlahan menjadi bagian dari cerita yang tidak mudah dilupakan.</p>
+
+            <p>Dan entah sejak kapan, ibill, namamu menjadi salah satu yang selalu terasa dekat dalam ingatanku, meski jarak masih menjadi bagian dari kisah yang kita jalani.</p>
+
+            <p>Hari ini, saat usiamu bertambah, aku hanya ingin menitipkan beberapa kata yang mungkin sederhana, tetapi lahir dari ketulusan.</p>
+
+            <p>Terima kasih telah hadir.</p>
+
+            <p>Terima kasih untuk setiap percakapan yang mengisi hari-hari biasa dengan makna yang lebih hangat. Untuk setiap cerita yang kau bagikan. Untuk setiap tawa yang mampu menembus ribuan kilometer dan tetap terasa dekat.</p>
+
+            <p>Tidak semua pertemuan meninggalkan jejak. Namun ada beberapa orang yang kehadirannya menetap dengan tenang, seperti cahaya senja yang tidak pernah meminta untuk diperhatikan, tetapi selalu dirindukan ketika mulai menghilang.</p>
+
+            <p>Dan bagiku, kau adalah salah satu di antaranya.</p>
+
+            <p>Di hari istimewamu ini, aku berdoa semoga hidup memperlakukanmu dengan kelembutan yang sama seperti caramu memperlakukan orang lain.</p>
+
+            <p>Semoga kesehatan selalu menemanimu.</p>
+
+            <p>Semoga langkah-langkahmu dimudahkan.</p>
+
+            <p>Semoga setiap doa yang kau simpan diam-diam menemukan jalannya untuk menjadi nyata.</p>
+
+            <p>Semoga setiap kesedihan yang pernah singgah digantikan dengan kebahagiaan yang lebih besar dari yang kau bayangkan.</p>
+
+            <p>Jangan terlalu keras pada dirimu sendiri, ibilll.</p>
+
+            <p>Tidak apa jika sesekali merasa lelah. Tidak apa jika perjalananmu belum sampai pada tujuan yang kau inginkan. Sebab sejauh ini, kau telah melangkah dengan sangat baik dan telah bertahan lebih kuat daripada yang mungkin kau sadari.</p>
+
+            <p>Selamat ulang tahun.</p>
+
+            <p>Semoga tahun ini menghadirkan lebih banyak alasan untuk tersenyum, lebih banyak keberanian untuk bermimpi, dan lebih banyak ketenangan untuk menikmati setiap proses kehidupan.</p>
+
+            <p>Dan meski jarak masih menjadi bagian dari cerita kita hari ini, ketahuilah bahwa di suatu tempat, ada seseorang yang selalu menyimpan doa-doa baik untukmu.</p>
+
+            <p>Selamat bertambah usia, Siti Nur Tasbillah.</p>
+
+            <p>Tetaplah menjadi dirimu sendiri.</p>
+
+            <p>Karena dirimu, apa adanya, sudah lebih dari cukup.</p>
+
+            <p>— Dengan segala doa terbaik.<br>tertanda<br>Awan</p>
+          </div>
+
+          <span class="letter__sign">— Awan</span>
+        </div>
+      </div>
+
+      <div class="orb-decoration orb-violet" style="width:700px;height:700px;top:-20%;left:-15%;opacity:0.25;"></div>
+    </section>
+
+    <!-- ─── FINALE ────────────────────────────────────────── -->
+    <section class="finale" id="finale" data-scene="finale">
+      <div class="finale__bg-glow" aria-hidden="true"></div>
+
+      <div class="finale__inner">
+        <span class="finale__heart" aria-hidden="true">♡</span>
+        <h2 class="finale__quote t-hero glow-text">
+          Selamat Ulang Tahun,<br />Siti Nur<br /><em>Tasbillah.</em>
+        </h2>
+        <p class="finale__sub t-label" style="margin-top:40px;">
+          Tahun baru kehidupan, harapan baru, doa baru.
+        </p>
+
+        <div style="margin-top:60px;">
+          <a href="#hero" class="btn btn-primary pulse-glow" data-magnetic>
+            Kembali ke Awal ♡
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ─── FOOTER ────────────────────────────────────────────── -->
+  <footer>
+    <p>made with devotion &amp; too many sleepless nights &nbsp;·&nbsp; Awan ♡</p>
+  </footer>
+
+  <!-- ════════════════════════════════════════════════════════
+       SCRIPTS
+       ════════════════════════════════════════════════════════ -->
+
+  <!-- CDN Libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/TextPlugin.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/CustomEase.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+
+  <!-- Core -->
+  <script src="js/core/config.js"></script>
+  <script src="js/core/state.js"></script>
+  <script src="js/core/app-controller.js"></script>
+
+  <!-- Systems -->
+  <script src="js/systems/performance.js"></script>
+  <script src="js/systems/galaxy-background.js"></script>
+  <script src="js/systems/three-background.js"></script>
+  <script src="js/systems/preloader.js"></script>
+  <script src="js/systems/audio-system.js"></script>
+
+  <!-- Engine -->
+  <script src="js/engine/animation-engine.js"></script>
+  <script src="js/engine/scene-manager.js"></script>
+  <script src="js/engine/interaction-engine.js"></script>
+
+  <!-- Main -->
+  <script src="js/main/script.js"></script>
+
+</body>
+</html>
