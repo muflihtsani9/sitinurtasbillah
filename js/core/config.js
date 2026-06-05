@@ -118,7 +118,12 @@ const CONFIG = {
   // Rasio foto ideal: 3:4 (portrait) — misal 600x800px atau 900x1200px
   //
   gallery: [
-    { img: '', caption: "Selamat Ulang Tahun, Siti Nur Tasbillah.", tag: "Bibil" },
+    { img: 'assets/images/img1.jpeg', caption: "Selamat Ulang Tahun, Siti Nur Tasbillah.", tag: "Bibil" },
+    { img: 'assets/images/img2.jpeg', caption: "Kenangan manis kita hari ini.", tag: "Kenangan" },
+    { img: 'assets/images/img3.jpeg', caption: "Semoga selalu ceria seperti senyummu.", tag: "Doa" },
+    { img: 'assets/images/img4.jpeg', caption: "Terima kasih sudah menjadi inspirasiku.", tag: "Terima kasih" },
+    { img: 'assets/images/img5.jpeg', caption: "Momen spesial untuk hari ulang tahunmu.", tag: "Spesial" },
+    { img: 'assets/images/img6.jpeg', caption: "Semoga setiap hari terasa lebih hangat.", tag: "Cinta" },
   ],
 };
 
